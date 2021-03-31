@@ -1,1 +1,1 @@
-Welcome to the Kwitter wiki!
+Welcome to the Kwitter!
